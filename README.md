@@ -1,16 +1,71 @@
-# React + Vite
+# Nexa – AI Career Guidance Platform 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Nexa is a career guidance web application designed to help students explore their skills, discover career opportunities, and plan their professional growth.
 
-Currently, two official plugins are available:
+##  Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Student Profile:** Manage personal information, qualifications, skills and career interests.
+- **Skill Management:** Explore and organize technical skills.
+- **Skill Graph:** Visualize skills and their relationships.
+- **Career Matching:** Explore career paths based on your profile.
+- **Learning Roadmaps:** Access structured career-learning paths.
+- **Course Exploration:** Discover relevant learning resources.
+- **Progress Tracking:** Monitor learning progress.
+- **Reports:** Generate progress reports.
+- **AI Mentor:** Dedicated AI mentor interface.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- Vite
+- Tailwind CSS
+- Recharts
+- Capacitor
+- jsPDF
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+   `git clone https://github.com/gouri2582006-png/nexa-ai.git`
+
+2. Navigate to the project:
+
+   `cd nexa-ai`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the local URL displayed in your terminal.
+
+##  Project Structure
+
+- `src/components` – Reusable UI components
+- `src/pages` – Application pages
+- `src/assets` – Images and static assets
+- `public` – Public assets
+- `android` – Android application configuration
+
+## Developer
+
+Gouri Sharma
+
+B.Tech Computer Science & Engineering
+
+[GitHub](https://github.com/gouri2582006-png) | [LinkedIn](https://www.linkedin.com/in/gouri-sharma-a7008b457)
+
+---
+
+*Built with React and JavaScript.*
